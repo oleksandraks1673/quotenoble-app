@@ -33,7 +33,7 @@ body{font-size:17px;line-height:1.5;color:#10263d}
 <header class="top"><div class="brand"><div class="mark" style="background:transparent;box-shadow:none"><img src="https://raw.githubusercontent.com/oleksandraks1673/quotenoble-app/main/icon.png" alt="Quote.Noble logo" class="lite-logo" style="width:46px;height:46px;object-fit:contain;border-radius:10px"></div></div></header>
 <main>
 <section id="home" class="page active">
-<div class="hero"><h1 id="welcomeHeading">Welcome</h1><p>Your customers, quotes and invoices — all in one easy place.</p><div class="actions"><button class="btn primary" onclick="newDoc('Quote')">＋ New quote</button><button class="btn" onclick="newDoc('Invoice')">＋ New invoice</button></div></div>
+<div class="hero"><h1 id="welcomeHeading">Welcome</h1><div class="actions"><button class="btn primary" onclick="newDoc('Quote')">＋ New quote</button><button class="btn" onclick="newDoc('Invoice')">＋ New invoice</button></div></div>
 <div class="stats" style="grid-template-columns:repeat(3,1fr);margin-top:14px">
 <button class="stat" style="text-align:left;border:1px solid var(--line);cursor:pointer" onclick="showPage('customers')"><span style="font-weight:750;color:#1688d8">CUSTOMERS</span><strong id="customerCount">0</strong><span>Your client list →</span></button>
 <button class="stat" style="text-align:left;border:1px solid var(--line);cursor:pointer" onclick="showPage('quotes')"><span style="font-weight:750;color:#1688d8">QUOTES</span><strong id="quoteCount">0</strong><span>Create & manage →</span></button>
