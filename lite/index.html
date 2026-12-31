@@ -35,12 +35,12 @@ body{font-size:17px;line-height:1.5;color:#10263d}
 <section id="home" class="page active">
 <div class="hero"><h1 id="welcomeHeading">Welcome</h1><div class="actions"><button class="btn primary" onclick="newDoc('Quote')">＋ New quote</button><button class="btn" onclick="newDoc('Invoice')">＋ New invoice</button></div></div>
 <div class="stats" style="grid-template-columns:repeat(3,1fr);margin-top:14px">
-<button class="stat" style="text-align:left;border:1px solid var(--line);cursor:pointer" onclick="showPage('customers')"><span style="font-weight:750;color:#1688d8">CUSTOMERS</span><strong id="customerCount">0</strong><span>Your client list →</span></button>
+<button class="stat" style="text-align:left;border:1px solid var(--line);cursor:pointer" onclick="showPage('customers')"><span style="font-weight:750;color:#1688d8">CUSTOMERS</span><strong id="customerCount">0</strong></button>
 <button class="stat" style="text-align:left;border:1px solid var(--line);cursor:pointer" onclick="showPage('quotes')"><span style="font-weight:750;color:#1688d8">QUOTES</span><strong id="quoteCount">0</strong><span>Create & manage →</span></button>
-<button class="stat" style="text-align:left;border:1px solid var(--line);cursor:pointer" onclick="showPage('invoices')"><span style="font-weight:750;color:#1688d8">INVOICES</span><strong id="invoiceCount">0</strong><span>Bill your customers →</span></button></div>
-<div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px"><div><span class="muted">Outstanding invoices</span><div id="outstanding" style="font-size:22px;font-weight:800">$0</div></div><button class="btn small" onclick="showPage('documents');document.getElementById('docSearch').value='Invoice';renderDocuments()">View invoices</button></div>
+<button class="stat" style="text-align:left;border:1px solid var(--line);cursor:pointer" onclick="showPage('invoices')"><span style="font-weight:750;color:#1688d8">INVOICES</span><strong id="invoiceCount">0</strong></button></div>
+<div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px"><div><span class="muted">Unpaid invoices</span><div id="outstanding" style="font-size:22px;font-weight:800">$0</div></div><button class="btn small" onclick="showPage('documents');document.getElementById('docSearch').value='Invoice';renderDocuments()">View</button></div>
 
-<div class="section-head"><h2>Recent documents</h2><button class="btn small" onclick="showPage('documents')">View all</button></div><div id="recent" class="list"></div>
+<div class="section-head"><h2>Recent</h2><button class="btn small" onclick="showPage('documents')">View all</button></div><div id="recent" class="list"></div>
 </section>
 <section id="editor" class="page">
 <div class="section-head"><h2 id="editorTitle">New quote</h2><button class="btn small" onclick="showPage('home')">Cancel</button></div>
