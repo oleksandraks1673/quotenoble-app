@@ -11,6 +11,23 @@
 @media print{body{background:white}.top,.nav,.no-print,.hero,.stats,.section-head,.docbuttons{display:none!important}.shell{padding:0;max-width:none}.page{display:none!important}#printArea{display:block!important}.print-sheet{padding:20px;color:#222}.print-head{display:flex;justify-content:space-between;border-bottom:2px solid #d97836;padding-bottom:16px}.print-head{display:flex;justify-content:space-between;align-items:flex-start;gap:22px;min-width:0}.print-business{display:flex;align-items:flex-start;gap:14px;min-width:0;flex:1}.print-logo-wrap{width:132px;height:82px;flex:0 0 132px;display:flex;align-items:center;justify-content:flex-start;overflow:hidden}.print-logo{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}.print-business-copy{min-width:0;overflow-wrap:anywhere}.print-business-copy h1{overflow-wrap:anywhere}.print-doc-title{flex:0 0 auto;text-align:right;white-space:nowrap}.print-bullet{display:inline-block;margin-right:8px;font-weight:900;color:#222}.item-desc-wrap{display:flex;align-items:center;gap:7px;min-width:0}.item-desc-wrap input{min-width:0;flex:1}.item-bullet{font-size:20px;font-weight:900;line-height:1;color:#087ac4;flex:0 0 auto}@media(max-width:520px){.print-head{gap:10px}.print-logo-wrap{width:86px;height:64px;flex-basis:86px}.print-business{gap:8px}.print-business-copy h1{font-size:17px}.print-doc-title h1{font-size:18px}}@media print{.print-head,.print-business,.print-doc-title{break-inside:avoid}.print-logo{max-width:132px;max-height:82px}}.print-head h1{margin:0}.print-meta{display:flex;justify-content:space-between;margin:22px 0}.print-table{width:100%;border-collapse:collapse}.print-table th,.print-table td{padding:10px;border-bottom:1px solid #ddd;text-align:left}.print-table td:last-child,.print-table th:last-child{text-align:right}.print-total{margin:20px 0 0 auto;width:240px}.print-total div{display:flex;justify-content:space-between;padding:5px}.print-total .grand{font-size:20px;font-weight:800;border-top:1px solid #aaa}}
 :root{--ink:#10263d;--muted:#344b61;--line:#c5d7e6;--paper:#f1f7fc;--orange:#087ac4;--soft:#d9edfc}
 body{font-size:17px;line-height:1.5;color:#10263d}
+/* Refined mobile home layout */
+.shell{padding-top:24px}
+.top{margin-bottom:28px;min-height:68px}
+.brand .mark{width:68px;height:68px}
+.hero{padding:26px 24px 24px;margin-bottom:22px;border-radius:24px;background:linear-gradient(135deg,#e8f5ff 0%,#d8edfc 100%);border:1px solid #d2e7f5}
+.hero h1{font-size:clamp(28px,5vw,34px);line-height:1.18;letter-spacing:-.8px;margin:0 0 22px}
+.hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero .actions .btn{min-height:62px;border-radius:15px;padding:13px 10px;font-size:16px;white-space:nowrap}
+.stats{gap:12px;margin:22px 0}
+.stat,.panel{border-radius:18px}
+.stat{min-height:132px;padding:16px 14px;display:flex;flex-direction:column;justify-content:center;gap:7px}
+.stat span{line-height:1.25}
+.stat strong{font-size:27px;line-height:1.1}
+.panel{padding:20px;margin-top:0!important}
+.section-head{margin:28px 0 13px}
+@media(max-width:390px){.shell{padding-left:14px;padding-right:14px}.hero{padding:23px 18px}.hero .actions{grid-template-columns:1fr;gap:10px}.hero .actions .btn{min-height:58px}.stats{gap:8px}.stat{min-height:116px;padding:13px 10px}.stat span{font-size:12px}.stat strong{font-size:24px}}
+
 .brand strong{font-size:21px}.brand small{color:#344b61;font-size:12px;font-weight:750}
 .btn{min-height:50px;padding:13px 18px;font-size:16px;font-weight:750;border:2px solid #b8ccdc;border-radius:13px}
 .btn.primary{background:#087ac4;border-color:#087ac4;color:#fff}.btn.small{min-height:44px;padding:10px 14px;font-size:14px}
@@ -30,7 +47,7 @@ body{font-size:17px;line-height:1.5;color:#10263d}
 </style></head>
 <body>
 <div class="shell">
-<header class="top"><div class="brand"><div class="mark" style="background:transparent;box-shadow:none"><img src="https://raw.githubusercontent.com/oleksandraks1673/quotenoble-app/main/icon.png" alt="Quote.Noble logo" class="lite-logo" style="width:46px;height:46px;object-fit:contain;border-radius:10px"></div></div></header>
+<header class="top"><div class="brand"><div class="mark" style="background:transparent;box-shadow:none"><img src="https://raw.githubusercontent.com/oleksandraks1673/quotenoble-app/main/icon.png" alt="Quote.Noble logo" class="lite-logo" style="width:68px;height:68px;object-fit:contain;border-radius:12px"></div></div></header>
 <main>
 <section id="home" class="page active">
 <div class="hero"><h1 id="welcomeHeading">Welcome</h1><div class="actions"><button class="btn primary" onclick="newDoc('Quote')">＋ New quote</button><button class="btn" onclick="newDoc('Invoice')">＋ New invoice</button></div></div>
